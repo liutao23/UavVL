@@ -1,13 +1,30 @@
 # UavVisualLocalization
 
+[![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-UavVL-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/happyPHD/UavVL)
+
 弱纹理环境下物理引导几何校验的无人机视觉定位完整实现。
 
 ## 注意
 
 1. 本代码包含论文中的无人机两阶段定位，同时扩展了一个YOLO检测模块，与论文内容不冲突
-2. 原始数据太大我在仓库里面删除了，一个示例文件大概5g，有需要的发邮件向我索取，然后将压缩包解压在工作目录就好！也可以等稿件录用以后，我们公布全部的卫星图处理脚本，自行处理也是可以的
+2. 原始数据体积较大，未直接存放在 GitHub 仓库中。约 5 GB 的示例数据压缩包 `demo_data.zip` 可通过 [Hugging Face](https://huggingface.co/datasets/happyPHD/UavVL) 获取，下载后解压至工作目录即可。也可邮件联系作者咨询数据获取及卫星图处理脚本。
 3. 有任何问题都可以发邮件询问，看到都会及时回复，也可以在issue里面提问
  <img width="131" height="153" alt="image" src="https://github.com/user-attachments/assets/e6400dba-cab3-492d-a89c-340081f8e606" />
+
+## 示例数据下载 / Demo Data
+
+- **Hugging Face 数据集：** [happyPHD/UavVL](https://huggingface.co/datasets/happyPHD/UavVL)
+- **ZIP 直接下载：** [demo_data.zip](https://huggingface.co/datasets/happyPHD/UavVL/resolve/main/demo_data.zip)
+
+也可以在项目工作目录中使用 Hugging Face CLI 下载并解压：
+
+```bash
+pip install -U huggingface_hub
+hf download happyPHD/UavVL demo_data.zip --repo-type dataset --local-dir .
+unzip demo_data.zip
+```
+
+如数据集访问受限，请先使用有访问权限的账号登录（`hf auth login`）。
 
 ## 支持的模型
 
